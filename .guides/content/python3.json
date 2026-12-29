@@ -1,0 +1,22 @@
+{
+  "id": "e6869632-6510-5995-a9df-2445c3169c87",
+  "title": "2. Python 3",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "python/main.py",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

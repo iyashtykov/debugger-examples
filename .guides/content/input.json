@@ -1,0 +1,27 @@
+{
+  "id": "48a6b53c-30eb-510c-a300-586013b9d40f",
+  "title": "11. Input",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "input/ask.cpp",
+      "panel": 1,
+      "action": "open"
+    },
+    {
+      "path": "input/ask.js",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

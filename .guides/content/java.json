@@ -1,0 +1,22 @@
+{
+  "id": "1ec99a8e-09a5-52f3-8bf5-6a6984d7c58f",
+  "title": "4. Java",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "java/Shop.java",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

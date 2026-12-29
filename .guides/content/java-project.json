@@ -1,0 +1,27 @@
+{
+  "id": "f78ab8b4-89b9-56f6-bbdb-16e1a60ba416",
+  "title": "5. Java project",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "java-project/shop/App.java",
+      "panel": 1,
+      "action": "open"
+    },
+    {
+      "path": "java-project/shop/Cart.java",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

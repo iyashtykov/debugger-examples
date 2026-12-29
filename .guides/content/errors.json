@@ -1,0 +1,37 @@
+{
+  "id": "a0420580-6b56-5096-8306-216d88f6ca81",
+  "title": "12. Errors",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "errors/crash.py",
+      "panel": 1,
+      "action": "open"
+    },
+    {
+      "path": "errors/Crash.java",
+      "panel": 1,
+      "action": "open"
+    },
+    {
+      "path": "errors/crash.c",
+      "panel": 1,
+      "action": "open"
+    },
+    {
+      "path": "errors/broken.c",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

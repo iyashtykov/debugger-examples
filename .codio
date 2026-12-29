@@ -1,0 +1,201 @@
+{
+  "commands": {
+    "Show installed versions": "bash setup/versions.sh"
+  },
+  "debugger": [
+    {
+      "type": "PYTHON3",
+      "command": "python/main.py Ann 3",
+      "before": "",
+      "uuid": "f058bcf6-eee6-51c4-8bd2-2e132a684151",
+      "name": "Python 3"
+    },
+    {
+      "type": "PYTHON",
+      "command": "python/main.py Ann 3",
+      "before": "",
+      "uuid": "33f7bb3e-3951-5669-8ec5-80fbe10baae3",
+      "name": "Python 2"
+    },
+    {
+      "type": "JAVA",
+      "command": "-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5105",
+      "before": "cd java && javac -g -d . Shop.java && java -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5105 Shop Ann 3",
+      "single": true,
+      "path": "Shop.java",
+      "args": "Ann 3",
+      "rootFolder": "java",
+      "uuid": "85a47274-146c-5e98-9b66-c7d5bf1423f0",
+      "name": "Java"
+    },
+    {
+      "type": "JAVA",
+      "command": "-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5105",
+      "before": "mkdir -p /tmp/debugger-examples/java-project && cd java-project && javac -g -d /tmp/debugger-examples/java-project shop/*.java && java -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5105 -cp /tmp/debugger-examples/java-project shop.App Ann 3",
+      "uuid": "761361bc-51b8-5b74-ae97-1fa97bc21e6a",
+      "name": "Java project"
+    },
+    {
+      "type": "GDB",
+      "command": "/tmp/debugger-examples/c/c/main Ann 3",
+      "before": "mkdir -p /tmp/debugger-examples/c/c && ln -sf ~/workspace/c/main.c /tmp/debugger-examples/c/c/main.c && cd /tmp/debugger-examples/c && CFLAGS=\"-std=c11 -g -lm \" make c/main",
+      "single": true,
+      "lang": "c",
+      "additionalCompilerFlags": "",
+      "sourcePath": "c/main.c",
+      "args": "Ann 3",
+      "uuid": "5123d128-97ff-594b-9a25-2317154ab9f2",
+      "name": "C"
+    },
+    {
+      "type": "GDB",
+      "command": "/tmp/debugger-examples/cpp/cpp/main Ann 3",
+      "before": "mkdir -p /tmp/debugger-examples/cpp/cpp && ln -sf ~/workspace/cpp/main.cpp /tmp/debugger-examples/cpp/cpp/main.cpp && cd /tmp/debugger-examples/cpp && CXXFLAGS=\"-g -std=c++11\" make cpp/main",
+      "single": true,
+      "lang": "cpp",
+      "additionalCompilerFlags": "-std=c++11",
+      "sourcePath": "cpp/main.cpp",
+      "args": "Ann 3",
+      "uuid": "f44576c2-e7f9-593d-8e28-3ef513727282",
+      "name": "C++"
+    },
+    {
+      "type": "GDB",
+      "command": "/tmp/debugger-examples/cpp-project/shop Ann 3",
+      "before": "make -C cpp-project",
+      "uuid": "ac3c6574-c5ad-54f5-9b6a-0e6073f7bbfe",
+      "name": "C++ project"
+    },
+    {
+      "type": "NODEJS",
+      "command": "node/main.js Ann 3",
+      "before": "",
+      "uuid": "7c5f434a-bbed-5329-a825-00a57317be72",
+      "name": "Node.js"
+    },
+    {
+      "type": "DENO",
+      "command": "deno/main.ts Ann 3",
+      "before": "",
+      "uuid": "7d250557-f525-501c-9afc-dbca51553828",
+      "name": "Deno"
+    },
+    {
+      "type": "GDB",
+      "command": "/tmp/debugger-examples/input-cpp/input/ask ",
+      "before": "mkdir -p /tmp/debugger-examples/input-cpp/input && ln -sf ~/workspace/input/ask.cpp /tmp/debugger-examples/input-cpp/input/ask.cpp && cd /tmp/debugger-examples/input-cpp && CXXFLAGS=\"-g \" make input/ask",
+      "single": true,
+      "lang": "cpp",
+      "additionalCompilerFlags": "",
+      "sourcePath": "input/ask.cpp",
+      "args": "",
+      "uuid": "9ce38b53-ef01-5733-94d6-e15d0c11da9b",
+      "name": "Input: C++"
+    },
+    {
+      "type": "NODEJS",
+      "command": "input/ask.js",
+      "before": "",
+      "uuid": "baa0827b-3a12-5175-afd3-661065558d76",
+      "name": "Input: Node.js"
+    },
+    {
+      "type": "PYTHON3",
+      "command": "{{filepath}}",
+      "before": "",
+      "uuid": "6d1eda08-ecfe-5a51-9485-a59b1c771d57",
+      "name": "Current file: Python 3"
+    },
+    {
+      "type": "JAVA",
+      "command": "-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5105",
+      "before": "javac -g -d . {{filepath}} && java -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5105 {{filepath}} ",
+      "single": true,
+      "path": "{{filepath}}",
+      "args": "",
+      "rootFolder": "",
+      "uuid": "2cc99037-eeb1-58b2-a883-874df8053c1b",
+      "name": "Current file: Java"
+    },
+    {
+      "type": "NODEJS",
+      "command": "{{filepath}}",
+      "before": "",
+      "uuid": "e42370eb-3c59-55b9-a1d9-aa2b76b2e67d",
+      "name": "Current file: Node.js"
+    },
+    {
+      "type": "GDB",
+      "command": "/tmp/debugger-examples-current-c ",
+      "before": "gcc -std=c11 -g -lm {{filepath}} -o /tmp/debugger-examples-current-c",
+      "single": true,
+      "lang": "c",
+      "additionalCompilerFlags": "",
+      "sourcePath": "{{filepath}}",
+      "args": "",
+      "uuid": "6c9a2781-f0d4-5920-a058-4086b92fba82",
+      "name": "Current file: C"
+    },
+    {
+      "type": "GDB",
+      "command": "/tmp/debugger-examples-current-cpp ",
+      "before": "g++ -g {{filepath}} -o /tmp/debugger-examples-current-cpp",
+      "single": true,
+      "lang": "cpp",
+      "additionalCompilerFlags": "",
+      "sourcePath": "{{filepath}}",
+      "args": "",
+      "uuid": "5ad11e4a-da88-5db7-9621-c0d8cba4444b",
+      "name": "Current file: C++"
+    },
+    {
+      "type": "PYTHON3",
+      "command": "errors/crash.py",
+      "before": "",
+      "uuid": "521a598e-7058-55e6-bd73-b03d683a5030",
+      "name": "Error: Python exception"
+    },
+    {
+      "type": "JAVA",
+      "command": "-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5105",
+      "before": "cd errors && javac -g -d . Crash.java && java -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5105 Crash ",
+      "single": true,
+      "path": "Crash.java",
+      "args": "",
+      "rootFolder": "errors",
+      "uuid": "700a5644-35b0-529b-8603-10689848d567",
+      "name": "Error: Java exception"
+    },
+    {
+      "type": "GDB",
+      "command": "/tmp/debugger-examples/error-c-segmentation-fault/errors/crash ",
+      "before": "mkdir -p /tmp/debugger-examples/error-c-segmentation-fault/errors && ln -sf ~/workspace/errors/crash.c /tmp/debugger-examples/error-c-segmentation-fault/errors/crash.c && cd /tmp/debugger-examples/error-c-segmentation-fault && CFLAGS=\"-std=c11 -g -lm \" make errors/crash",
+      "single": true,
+      "lang": "c",
+      "additionalCompilerFlags": "",
+      "sourcePath": "errors/crash.c",
+      "args": "",
+      "uuid": "76e17e58-6daf-57f8-9164-f2999c73fabd",
+      "name": "Error: C segmentation fault"
+    },
+    {
+      "type": "GDB",
+      "command": "/tmp/debugger-examples/error-does-not-compile/errors/broken ",
+      "before": "mkdir -p /tmp/debugger-examples/error-does-not-compile/errors && ln -sf ~/workspace/errors/broken.c /tmp/debugger-examples/error-does-not-compile/errors/broken.c && cd /tmp/debugger-examples/error-does-not-compile && CFLAGS=\"-std=c11 -g -lm \" make errors/broken",
+      "single": true,
+      "lang": "c",
+      "additionalCompilerFlags": "",
+      "sourcePath": "errors/broken.c",
+      "args": "",
+      "uuid": "00c14cce-66e2-5b3a-98a7-29c3b60a8438",
+      "name": "Error: does not compile"
+    },
+    {
+      "type": "PYTHON3",
+      "command": "errors/missing.py",
+      "before": "",
+      "uuid": "b1d0453e-0c19-549c-b52c-93b26d71c4e1",
+      "name": "Error: no such file"
+    }
+  ]
+}

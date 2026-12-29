@@ -1,0 +1,22 @@
+{
+  "id": "97989a41-f6f4-5c51-94f2-b4eaf546ccf8",
+  "title": "1. Start here",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "#terminal: bash setup/versions.sh",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

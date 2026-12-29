@@ -1,0 +1,22 @@
+{
+  "id": "ec76761e-fe8b-55c2-9e0c-3c94edf2fba6",
+  "title": "10. Deno",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "deno/main.ts",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

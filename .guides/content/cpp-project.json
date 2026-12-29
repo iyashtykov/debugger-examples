@@ -1,0 +1,27 @@
+{
+  "id": "d929888e-dcee-5057-8846-0091e85b8a81",
+  "title": "8. C++ project",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "cpp-project/main.cpp",
+      "panel": 1,
+      "action": "open"
+    },
+    {
+      "path": "cpp-project/cart.cpp",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

@@ -1,0 +1,22 @@
+{
+  "id": "b066691a-9ca9-58bc-bf34-03144d3218f5",
+  "title": "14. Other versions",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "#terminal: bash setup/versions.sh",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree-guides-left",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}
