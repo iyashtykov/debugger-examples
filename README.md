@@ -43,9 +43,10 @@ One language takes about two minutes. Breakpoints are kept in the project, not i
 | 22.04 (Java 21 stack) | 3.10, 3.12 \* | 21, 11 | 22 | - | gdb 12.1 |
 | 26.04 | 3.14 \* | 25 | 24, 20 | 2.9 | gdb 17.1 |
 
-\* works without Local variables, see below.
+\* works without Local variables, see below. The table shows what was checked: some versions were installed with
+`setup/install.sh`, a stack may have another one (Super Stack has Java 11).
 
-The versions installed with `setup/install.sh` (Python 3.12 and 2.7 on 22.04, Java 11, Node.js 20) were checked without breakpoints.
+Checked without breakpoints: Python 3.12 and 2.7 on 22.04, Java 11, Node.js 20.
 
 ## Known problems
 
